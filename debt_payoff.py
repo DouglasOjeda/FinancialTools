@@ -1,3 +1,4 @@
+# Debt payoff script
 def sum_balances():
   total_balance = 0
   for account in accounts:
